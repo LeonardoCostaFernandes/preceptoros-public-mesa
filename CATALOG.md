@@ -115,6 +115,14 @@ Detailed specifications: [`catalog/frontend-missions.md`](catalog/frontend-missi
 | [I6](catalog/frontend-missions.md#i6) | Specify Separation of Communications Panels | D2 | `preceptoros-web` | Open |
 | [I7](catalog/frontend-missions.md#i7) | Audit and Remove Broken Links in Web Panels | D1 | `preceptoros-web` | Open |
 
+### D. Business Intelligence and Commercial Research
+
+Detailed specification: [LABI-01](missions/LABI-01-personalised-business-demo-engine.md).
+
+| ID | Title | Depth | Source Repository | Status |
+|---|---|---|---|---|
+| [LABI-01](missions/LABI-01-personalised-business-demo-engine.md) | Research a Personalised Business Demo Engine | D3 (proposed; specification depth) | `lab` / external public sources | Open |
+
 ---
 
 ## 3. Machine-Readable Mirror
